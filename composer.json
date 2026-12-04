@@ -15,12 +15,12 @@
     "ext-json": "^8.4",
     "composer-plugin-api": "^2",
     "phpunit/phpunit": "^13.4.7",
-    "wyrihaximus/phpstan-rules-wrapper": "^14.10.2",
+    "wyrihaximus/phpstan-rules-wrapper": "^14.11.0",
     "wyrihaximus/qa-tooling-wrapper": "^2.7.0",
     "wyrihaximus/rector-config": "^1.0.0"
   },
   "require-dev": {
-    "wyrihaximus/makefiles": "^0.15.5"
+    "wyrihaximus/makefiles": "^0.16.1"
   },
   "conflict": {
     "beberlei/assert": "<3.3.4",
