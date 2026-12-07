@@ -24,7 +24,7 @@ When [wyrihaximus/makefiles](https://github.com/WyriHaximus/makefiles) is presen
 
 This package provides a PHPStan extension so your test classes may extend `WyriHaximus\TestUtilities\TestCase`.
 
-When [phpstan/extension-installer](https://github.com/phpstan/extension-installer) is enabled, the extension is registered automatically; no manual configuration required.
+When [phpstan/extension-installer](https://github.com/phpstan/extension-installer) is active, the extension registers automatically without manual configuration.
 
 <details>
 <summary>Manual configuration</summary>
@@ -36,7 +36,7 @@ includes:
     - vendor/wyrihaximus/test-utilities/extension.neon
 ```
 
-The following PHPStan extensions are provided through [`wyrihaximus/phpstan-rules-wrapper`](https://github.com/WyriHaximus/php-phpstan-rules-wrapper):
+The following PHPStan extensions come from [`wyrihaximus/phpstan-rules-wrapper`](https://github.com/WyriHaximus/php-phpstan-rules-wrapper):
 
 <!-- included-tooling:wyrihaximus/phpstan-rules-wrapper:start -->
 * [`ergebnis/phpstan-rules`](https://packagist.org/packages/ergebnis/phpstan-rules)
@@ -63,7 +63,7 @@ Extend `WyriHaximus\TestUtilities\TestCase` in your tests for temporary director
 
 Before each test, `initializeTemporaryTestEnvironment()` creates a unique temporary directory and namespace. After each test, `cleanUpTemporaryTestEnvironment()` removes them.
 
-Mockery integration is included, along with helpers such as:
+The package includes Mockery integration, along with helpers such as:
 
 - `getTmpDir()`: a unique temporary directory for each test
 - `getRandomNameSpace()`: a unique namespace string for each test
@@ -74,7 +74,7 @@ Mockery integration is included, along with helpers such as:
 
 ## Rector
 
-Rector configuration is provided through [`wyrihaximus/rector-config`](https://github.com/WyriHaximus/rectorphp-config), which pulls in [`rector/rector`](https://packagist.org/packages/rector/rector) and applies defaults for `etc`, `examples`, `src`, and `tests`. It also converts supported docblock annotations to attributes.
+Rector configuration comes through [`wyrihaximus/rector-config`](https://github.com/WyriHaximus/rectorphp-config), which pulls in [`rector/rector`](https://packagist.org/packages/rector/rector) and applies defaults for `etc`, `examples`, `src`, and `tests`. It also converts supported doc comment annotations to attributes.
 
 Create `etc/qa/rector.php`:
 
@@ -90,7 +90,7 @@ return RectorConfig::configure(dirname(__DIR__, 2));
 
 # Included tooling
 
-Most QA tooling is bundled through [`wyrihaximus/qa-tooling-wrapper`](https://github.com/WyriHaximus/php-qa-tooling-wrapper):
+Most QA tooling comes through [`wyrihaximus/qa-tooling-wrapper`](https://github.com/WyriHaximus/php-qa-tooling-wrapper):
 
 <!-- included-tooling:wyrihaximus/qa-tooling-wrapper:start -->
 * [`ergebnis/composer-normalize`](https://packagist.org/packages/ergebnis/composer-normalize)
@@ -114,8 +114,10 @@ Most QA tooling is bundled through [`wyrihaximus/qa-tooling-wrapper`](https://gi
 
 The MIT License (MIT)
 
-Copyright (c) 2026 Cees-Jan Kiewiet
+Copyright © 2026 Cees-Jan Kiewiet
 
+<!-- vale proselint.CurlyQuotes = NO -->
+<!-- vale write-good = NO -->
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -126,6 +128,7 @@ furnished to do so, subject to the following conditions:
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 
+<!-- vale neighbor.AllCapsProse = NO -->
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
@@ -133,3 +136,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+<!-- vale neighbor.AllCapsProse = yes -->
+<!-- vale write-good = yes -->
+<!-- vale proselint.CurlyQuotes = yes -->
