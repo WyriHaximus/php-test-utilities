@@ -37,7 +37,7 @@ use const PHP_INT_MAX;
 
 final class Installer implements PluginInterface, EventSubscriberInterface
 {
-    /** @return array<string, array<string|int>> */
+    /** @return array<string, array<array{0: string, 1?: int}>|array{0: string, 1?: int}|string> */
     public static function getSubscribedEvents(): array
     {
         return [ScriptEvents::PRE_AUTOLOAD_DUMP => ['findEventListeners', PHP_INT_MAX]];
