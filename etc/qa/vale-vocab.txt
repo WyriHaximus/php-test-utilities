@@ -481,6 +481,7 @@ after
 after_ci
 after_last
 after_last_ci
+agent-detector
 all
 always_assert
 andanyotherargs
@@ -1134,6 +1135,7 @@ dict
 die
 diff
 diff_by_key
+differ
 dir
 directed
 directoryexists
@@ -2103,7 +2105,6 @@ locale_lookup
 locale_parse
 locale_set_default
 localeconv
-localheinz
 localtime
 log
 log10
@@ -3479,7 +3480,6 @@ swoole_async_writefile
 swoole_event_defer
 swoole_event_del
 swoole_event_write
-symbol-parser
 symfony
 symlink
 symplify
