@@ -24,7 +24,7 @@ Before doing anything read this file to ensure you are up to date with it.
 - Always check `AGENTS.md` when starting on a task.
 - After each logical block of changes made ensure `make contrib` passes.
 - Before you return to the uses run `make` to ensure all QA checks pass.
-- Use `make unit-testing-filter TESTCLASSNAME_OR_TESTMETHODNAME` to run a specific test.
+- Use `make unit-testing-filter TESTCLASSNAME_OR_TESTMETHODNAME` to run a specific test, and `make mutation-testing-filter PATH [PATH…]` to mutation test specific source and/or test files.
 - Always add unit tests for new code.
 - If `composer.lock` is out of sync with `composer.json`, run `make update`.
 

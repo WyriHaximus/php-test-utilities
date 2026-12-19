@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6fbd26bc6f65e1bdd1a290464e019524",
+    "content-hash": "262454d8fdc74467b968ee92aa34c8f9",
     "packages": [
         {
             "name": "beberlei/assert",
@@ -1662,16 +1662,16 @@
         },
         {
             "name": "ergebnis/phpstan-rules",
-            "version": "2.19.0",
+            "version": "2.20.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/phpstan-rules.git",
-                "reference": "538387f06e6a444669e242df45b2d68b3dc0682a"
+                "reference": "7b6b3a18d368be70f6f1c9a4aba9322b035767d7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/phpstan-rules/zipball/538387f06e6a444669e242df45b2d68b3dc0682a",
-                "reference": "538387f06e6a444669e242df45b2d68b3dc0682a",
+                "url": "https://api.github.com/repos/ergebnis/phpstan-rules/zipball/7b6b3a18d368be70f6f1c9a4aba9322b035767d7",
+                "reference": "7b6b3a18d368be70f6f1c9a4aba9322b035767d7",
                 "shasum": ""
             },
             "require": {
@@ -1684,19 +1684,18 @@
             "require-dev": {
                 "codeception/codeception": "^4.0.0 || ^5.0.0",
                 "doctrine/orm": "^2.20.0 || ^3.3.0",
-                "ergebnis/composer-normalize": "^2.57.0",
-                "ergebnis/license": "^2.9.0",
-                "ergebnis/php-cs-fixer-config": "^6.64.3",
-                "ergebnis/phpunit-slow-test-detector": "^2.27.0",
-                "ergebnis/rector-rules": "^1.19.0",
+                "ergebnis/composer-normalize": "^2.59.0",
+                "ergebnis/license": "^2.11.0",
+                "ergebnis/php-cs-fixer-config": "^6.69.1",
+                "ergebnis/phpunit-slow-test-detector": "^2.29.0",
+                "ergebnis/rector-config": "~0.6.0",
                 "fakerphp/faker": "^1.24.1",
-                "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan-deprecation-rules": "^2.0.5",
-                "phpstan/phpstan-phpunit": "^2.1.2",
-                "phpstan/phpstan-strict-rules": "^2.1.1",
+                "phpstan/extension-installer": "^1.4.4",
+                "phpstan/phpstan-deprecation-rules": "^2.0.7",
+                "phpstan/phpstan-phpunit": "^2.1.11",
+                "phpstan/phpstan-strict-rules": "^2.1.3",
                 "phpunit/phpunit": "^9.6.33",
                 "psr/container": "^2.0.2",
-                "rector/rector": "^2.8.3",
                 "symfony/finder": "^5.4.45",
                 "symfony/process": "^5.4.51"
             },
@@ -1708,7 +1707,7 @@
                     ]
                 },
                 "branch-alias": {
-                    "dev-main": "2.19-dev"
+                    "dev-main": "2.20-dev"
                 }
             },
             "autoload": {
@@ -1738,8 +1737,8 @@
                 "security": "https://github.com/ergebnis/phpstan-rules/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/phpstan-rules"
             },
-            "time": "2026-11-24T15:49:29+00:00",
-            "published-time": "2026-11-24T15:49:35+00:00"
+            "time": "2026-12-16T21:58:55+00:00",
+            "published-time": "2026-12-16T21:59:06+00:00"
         },
         {
             "name": "ergebnis/phpunit-slow-test-detector",
@@ -5503,16 +5502,16 @@
         },
         {
             "name": "phpstan/phpstan-phpunit",
-            "version": "2.1.8",
+            "version": "2.1.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-phpunit.git",
-                "reference": "bd9caafb3e7f575024e3723f5a7f3b9272f8ec0f"
+                "reference": "86f22d8de00a3b8ce9e9b8a263679d454376fafc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/bd9caafb3e7f575024e3723f5a7f3b9272f8ec0f",
-                "reference": "bd9caafb3e7f575024e3723f5a7f3b9272f8ec0f",
+                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/86f22d8de00a3b8ce9e9b8a263679d454376fafc",
+                "reference": "86f22d8de00a3b8ce9e9b8a263679d454376fafc",
                 "shasum": ""
             },
             "require": {
@@ -5524,7 +5523,7 @@
                 "phpunit/phpunit": "<7.0"
             },
             "require-dev": {
-                "nikic/php-parser": "^5",
+                "nikic/php-parser": "^5.9",
                 "php-parallel-lint/php-parallel-lint": "^1.2",
                 "phpstan/phpstan-deprecation-rules": "^2.0",
                 "phpstan/phpstan-strict-rules": "^2.0",
@@ -5555,10 +5554,10 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-phpunit/issues",
-                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.8"
+                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.11"
             },
-            "time": "2026-12-05T09:18:45+00:00",
-            "published-time": "2026-12-05T09:22:08+00:00"
+            "time": "2026-12-11T07:42:07+00:00",
+            "published-time": "2026-12-11T07:43:49+00:00"
         },
         {
             "name": "phpstan/phpstan-strict-rules",
@@ -8308,16 +8307,16 @@
         },
         {
             "name": "shipmonk/dead-code-detector",
-            "version": "1.6.0",
+            "version": "1.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/shipmonk-rnd/dead-code-detector.git",
-                "reference": "a01116beb8c22faae02fb446f8b4b772b83667ba"
+                "reference": "1aa136021952df09caad0c415d3cf6662e466265"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/shipmonk-rnd/dead-code-detector/zipball/a01116beb8c22faae02fb446f8b4b772b83667ba",
-                "reference": "a01116beb8c22faae02fb446f8b4b772b83667ba",
+                "url": "https://api.github.com/repos/shipmonk-rnd/dead-code-detector/zipball/1aa136021952df09caad0c415d3cf6662e466265",
+                "reference": "1aa136021952df09caad0c415d3cf6662e466265",
                 "shasum": ""
             },
             "require": {
@@ -8393,10 +8392,10 @@
             ],
             "support": {
                 "issues": "https://github.com/shipmonk-rnd/dead-code-detector/issues",
-                "source": "https://github.com/shipmonk-rnd/dead-code-detector/tree/1.6.0"
+                "source": "https://github.com/shipmonk-rnd/dead-code-detector/tree/1.6.1"
             },
-            "time": "2026-12-04T14:36:55+00:00",
-            "published-time": "2026-12-07T09:51:24+00:00"
+            "time": "2026-12-16T15:25:03+00:00",
+            "published-time": "2026-12-16T15:33:19+00:00"
         },
         {
             "name": "shipmonk/phpstan-rules",
@@ -10929,22 +10928,22 @@
         },
         {
             "name": "tomasvotruba/type-coverage",
-            "version": "2.5.1",
+            "version": "2.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TomasVotruba/type-coverage.git",
-                "reference": "2d8e722c1776a17f506f6a66cd325e50fbaa12ee"
+                "reference": "ffdea08a71d135e75aa4c4e648c39919bfb0b2cb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TomasVotruba/type-coverage/zipball/2d8e722c1776a17f506f6a66cd325e50fbaa12ee",
-                "reference": "2d8e722c1776a17f506f6a66cd325e50fbaa12ee",
+                "url": "https://api.github.com/repos/TomasVotruba/type-coverage/zipball/ffdea08a71d135e75aa4c4e648c39919bfb0b2cb",
+                "reference": "ffdea08a71d135e75aa4c4e648c39919bfb0b2cb",
                 "shasum": ""
             },
             "require": {
                 "entropy/entropy": "^0.4.23",
                 "php": ">=7.4",
-                "phpstan/phpstan": "^2.2"
+                "phpstan/phpstan": "^2.2.9"
             },
             "require-dev": {
                 "doctrine/collections": "^2.3",
@@ -10984,7 +10983,7 @@
             ],
             "support": {
                 "issues": "https://github.com/TomasVotruba/type-coverage/issues",
-                "source": "https://github.com/TomasVotruba/type-coverage/tree/2.5.1"
+                "source": "https://github.com/TomasVotruba/type-coverage/tree/2.5.2"
             },
             "funding": [
                 {
@@ -10996,8 +10995,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-09T19:09:05+00:00",
-            "published-time": "2026-10-09T19:09:39+00:00"
+            "time": "2026-12-18T10:31:34+00:00",
+            "published-time": "2026-12-18T10:32:16+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -11218,32 +11217,32 @@
         },
         {
             "name": "wyrihaximus/phpstan-rules-wrapper",
-            "version": "14.11.0",
+            "version": "14.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/php-phpstan-rules-wrapper.git",
-                "reference": "e153f98e4e91b3482d611b46a82a67060ac01cc1"
+                "reference": "0356d2792ff5dffba64b21614a3b926ef64e945b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/php-phpstan-rules-wrapper/zipball/e153f98e4e91b3482d611b46a82a67060ac01cc1",
-                "reference": "e153f98e4e91b3482d611b46a82a67060ac01cc1",
+                "url": "https://api.github.com/repos/WyriHaximus/php-phpstan-rules-wrapper/zipball/0356d2792ff5dffba64b21614a3b926ef64e945b",
+                "reference": "0356d2792ff5dffba64b21614a3b926ef64e945b",
                 "shasum": ""
             },
             "require": {
-                "ergebnis/phpstan-rules": "^2.19.0",
+                "ergebnis/phpstan-rules": "^2.20.0",
                 "php": "^8.4",
                 "phpstan/extension-installer": "^1.4.4",
                 "phpstan/phpstan": "^2.4.0",
                 "phpstan/phpstan-deprecation-rules": "^2.0.7",
                 "phpstan/phpstan-mockery": "^2.0.1",
-                "phpstan/phpstan-phpunit": "^2.1.7",
+                "phpstan/phpstan-phpunit": "^2.1.11",
                 "phpstan/phpstan-strict-rules": "^2.1.3",
-                "shipmonk/dead-code-detector": "^1.5.0",
+                "shipmonk/dead-code-detector": "^1.6.1",
                 "shipmonk/phpstan-rules": "^4.4.1",
                 "staabm/phpstan-psr3": "^1.0.3",
                 "symplify/phpstan-extensions": "^12.0.2",
-                "tomasvotruba/type-coverage": "^2.5.1",
+                "tomasvotruba/type-coverage": "^2.5.2",
                 "wyrihaximus/phpstan-no-safe": "^1.1.0",
                 "yamadashy/phpstan-friendly-formatter": "^1.5.0"
             },
@@ -11268,7 +11267,7 @@
             "description": "🌯 PHPStan rules wrapper",
             "support": {
                 "issues": "https://github.com/WyriHaximus/php-phpstan-rules-wrapper/issues",
-                "source": "https://github.com/WyriHaximus/php-phpstan-rules-wrapper/tree/14.11.0"
+                "source": "https://github.com/WyriHaximus/php-phpstan-rules-wrapper/tree/14.12.0"
             },
             "funding": [
                 {
@@ -11276,8 +11275,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T11:30:04+00:00",
-            "published-time": "2026-12-04T11:30:58+00:00"
+            "time": "2026-12-18T22:22:16+00:00",
+            "published-time": "2026-12-18T22:23:26+00:00"
         },
         {
             "name": "wyrihaximus/qa-tooling-wrapper",
@@ -11468,16 +11467,16 @@
     "packages-dev": [
         {
             "name": "wyrihaximus/makefiles",
-            "version": "0.16.2",
+            "version": "0.16.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/Makefiles.git",
-                "reference": "2d7622ed9d0ba0e0e48cc06bc4c1e85a2e0f66af"
+                "reference": "d2161f29aab470dca839ce746d5e6ff85300ec6a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/2d7622ed9d0ba0e0e48cc06bc4c1e85a2e0f66af",
-                "reference": "2d7622ed9d0ba0e0e48cc06bc4c1e85a2e0f66af",
+                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/d2161f29aab470dca839ce746d5e6ff85300ec6a",
+                "reference": "d2161f29aab470dca839ce746d5e6ff85300ec6a",
                 "shasum": ""
             },
             "require": {
@@ -11489,7 +11488,7 @@
                 "infection/infection": "<0.32.0"
             },
             "require-dev": {
-                "wyrihaximus/test-utilities": "^14.8.0"
+                "wyrihaximus/test-utilities": "^14.10.0"
             },
             "type": "composer-plugin",
             "extra": {
@@ -11518,7 +11517,7 @@
             "description": "🧱 Makefile building blocks",
             "support": {
                 "issues": "https://github.com/WyriHaximus/Makefiles/issues",
-                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.16.2"
+                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.16.4"
             },
             "funding": [
                 {
@@ -11526,8 +11525,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-07T09:44:18+00:00",
-            "published-time": "2026-12-07T09:47:29+00:00"
+            "time": "2026-12-17T06:33:02+00:00",
+            "published-time": "2026-12-17T06:34:04+00:00"
         }
     ],
     "aliases": [],
