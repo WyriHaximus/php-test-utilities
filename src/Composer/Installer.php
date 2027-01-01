@@ -159,18 +159,6 @@ final class Installer implements PluginInterface, EventSubscriberInterface
                 $composerJson['scripts']['post-update-cmd'] = self::addMakeOnInstallOrUpdateToScriptsSectionAndRemoveCommandsItReplaces($composerJson['scripts']['post-update-cmd']);
             }
 
-            if (is_array($composerJson) && array_key_exists('scripts', $composerJson) && is_array($composerJson['scripts'])) {
-                if (array_key_exists('post-install-cmd', $composerJson['scripts'])) {
-                    /** @phpstan-ignore argument.type */
-                    $composerJson['scripts']['post-install-cmd'] = self::addMakeOnInstallOrUpdateToScriptsSectionAndRemoveCommandsItReplaces($composerJson['scripts']['post-install-cmd']);
-                }
-
-                if (array_key_exists('post-update-cmd', $composerJson['scripts'])) {
-                    /** @phpstan-ignore argument.type */
-                    $composerJson['scripts']['post-update-cmd'] = self::addMakeOnInstallOrUpdateToScriptsSectionAndRemoveCommandsItReplaces($composerJson['scripts']['post-update-cmd']);
-                }
-            }
-
             $replacementComposerJsonString = json_encode($composerJson, JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
             if (is_string($replacementComposerJsonString)) {
                 $replacementComposerJsonHash = hash('sha512', $replacementComposerJsonString);

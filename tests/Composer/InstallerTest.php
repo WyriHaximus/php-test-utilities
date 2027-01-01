@@ -415,8 +415,8 @@ final class InstallerTest extends TestCase
                 'name'        => 'wyrihaximus/test-utilities',
                 'require-dev' => ['wyrihaximus/makefiles' => '^0.14'],
                 'scripts'     => [
-                    'post-install-cmd' => ['make on-install-or-update || true'],
-                    'post-update-cmd'  => ['make on-install-or-update || true'],
+                    'post-install-cmd' => ['make on-install-or-update || true', 'echo keep-me'],
+                    'post-update-cmd'  => ['echo keep-me-too', 'make on-install-or-update || true'],
                 ],
             ], JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT),
         ]);

@@ -69,7 +69,7 @@
                 "WyriHaximus\\TestUtilities\\ErrorExceptionFactory::create",
                 "WyriHaximus\\TestUtilities\\TestCase::getTmpDir",
                 "WyriHaximus\\TestUtilities\\TestCase::rmdir",
-                "WyriHaximus\\TestUtilities\\TestCase::setUp"
+                "WyriHaximus\\TestUtilities\\TestCase::initializeTemporaryTestEnvironment"
             ]
         },
         "ConcatOperandRemoval": {
@@ -77,7 +77,7 @@
                 "WyriHaximus\\TestUtilities\\ErrorExceptionFactory::create",
                 "WyriHaximus\\TestUtilities\\TestCase::getTmpDir",
                 "WyriHaximus\\TestUtilities\\TestCase::rmdir",
-                "WyriHaximus\\TestUtilities\\TestCase::setUp"
+                "WyriHaximus\\TestUtilities\\TestCase::initializeTemporaryTestEnvironment"
             ]
         },
         "Throw_": {

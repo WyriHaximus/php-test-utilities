@@ -88,6 +88,22 @@ use WyriHaximus\RectorPHP\RectorConfig;
 return RectorConfig::configure(dirname(__DIR__, 2));
 ```
 
+## StructArmed
+
+[StructArmed](https://github.com/boundwize/structarmed) configuration comes through [`wyrihaximus/structarmed-config`](https://github.com/WyriHaximus/php-structarmed-config), which has an entry point for packages, and one for projects.
+
+Create `etc/qa/structarmed.php`:
+
+```php
+<?php
+
+declare(strict_types=1);
+
+use WyriHaximus\StructArmed\StructArmedConfig;
+
+return StructArmedConfig::package(); // Or StructArmedConfig::project()
+```
+
 # Included tooling
 
 Most QA tooling comes through [`wyrihaximus/qa-tooling-wrapper`](https://github.com/WyriHaximus/php-qa-tooling-wrapper):

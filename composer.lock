@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "59838099ba528d8ef382992f18857114",
+    "content-hash": "7b53ef4650fef8e4fea46c5a3d20e8a6",
     "packages": [
         {
             "name": "beberlei/assert",
@@ -11558,6 +11558,64 @@
                 "source": "https://github.com/WyriHaximus/rectorphp-config/tree/1.0.0"
             },
             "time": "2026-08-08T14:12:59+00:00"
+        },
+        {
+            "name": "wyrihaximus/structarmed-config",
+            "version": "0.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/WyriHaximus/php-structarmed-config.git",
+                "reference": "0c821833ceda0e81f0776213371401e31ed42522"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/WyriHaximus/php-structarmed-config/zipball/0c821833ceda0e81f0776213371401e31ed42522",
+                "reference": "0c821833ceda0e81f0776213371401e31ed42522",
+                "shasum": ""
+            },
+            "require": {
+                "boundwize/structarmed": "^0.25.3",
+                "nikic/php-parser": "^5.10",
+                "php": "^8.4"
+            },
+            "require-dev": {
+                "mammatus/cron-attributes": "^2.0.1",
+                "mammatus/cron-contracts": "^1.0.1",
+                "mammatus/queue-attributes": "^0.2.0",
+                "mammatus/queue-contracts": "^0.1.0",
+                "wyrihaximus/makefiles": "^0.16.4",
+                "wyrihaximus/qa-tooling-wrapper": "^2.9.0",
+                "wyrihaximus/rector-config": "^1.0.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "WyriHaximus\\StructArmed\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Cees-Jan Kiewiet",
+                    "email": "ceesjank@gmail.com"
+                }
+            ],
+            "description": "🏛️ StructArmed configuration tooling",
+            "support": {
+                "issues": "https://github.com/WyriHaximus/php-structarmed-config/issues",
+                "source": "https://github.com/WyriHaximus/php-structarmed-config/tree/0.2.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/WyriHaximus",
+                    "type": "github"
+                }
+            ],
+            "time": "2027-01-01T14:49:25+00:00",
+            "published-time": "2027-01-01T14:50:18+00:00"
         },
         {
             "name": "yamadashy/phpstan-friendly-formatter",
