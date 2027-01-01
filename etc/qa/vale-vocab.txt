@@ -770,6 +770,7 @@ bool
 boolval
 both
 bounded
+boundwize
 box
 boyscout
 byte
@@ -1956,6 +1957,7 @@ json_last_error
 json_last_error_msg
 json_validate
 jsonlint
+jsonrecast
 justinrainbow
 key
 key_exists
@@ -3393,6 +3395,7 @@ strtolower
 strtotime
 strtoupper
 strtr
+structarmed
 strval
 subagent
 subagents
