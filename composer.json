@@ -16,7 +16,7 @@
     "composer-plugin-api": "^2",
     "phpunit/phpunit": "^13.5.7",
     "wyrihaximus/phpstan-rules-wrapper": "^14.12.0",
-    "wyrihaximus/qa-tooling-wrapper": "^2.9.0",
+    "wyrihaximus/qa-tooling-wrapper": "^3.0.0",
     "wyrihaximus/rector-config": "^1.0.0"
   },
   "require-dev": {

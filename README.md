@@ -93,6 +93,7 @@ return RectorConfig::configure(dirname(__DIR__, 2));
 Most QA tooling comes through [`wyrihaximus/qa-tooling-wrapper`](https://github.com/WyriHaximus/php-qa-tooling-wrapper):
 
 <!-- included-tooling:wyrihaximus/qa-tooling-wrapper:start -->
+* [`boundwize/structarmed`](https://packagist.org/packages/boundwize/structarmed)
 * [`ergebnis/composer-normalize`](https://packagist.org/packages/ergebnis/composer-normalize)
 * [`ergebnis/phpunit-slow-test-detector`](https://packagist.org/packages/ergebnis/phpunit-slow-test-detector)
 * [`icanhazstring/composer-unused`](https://packagist.org/packages/icanhazstring/composer-unused)
@@ -114,7 +115,7 @@ Most QA tooling comes through [`wyrihaximus/qa-tooling-wrapper`](https://github.
 
 The MIT License (MIT)
 
-Copyright © 2026 Cees-Jan Kiewiet
+Copyright © 2027 Cees-Jan Kiewiet
 
 <!-- vale proselint.CurlyQuotes = NO -->
 <!-- vale write-good = NO -->
