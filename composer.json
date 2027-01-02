@@ -21,7 +21,7 @@
     "wyrihaximus/structarmed-config": "^0.2.0"
   },
   "require-dev": {
-    "wyrihaximus/makefiles": "^0.16.4"
+    "wyrihaximus/makefiles": "^0.17.0"
   },
   "conflict": {
     "beberlei/assert": "<3.3.4",
