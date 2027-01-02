@@ -14,4 +14,4 @@ permissions:
 jobs:
   ci:
     name: Continuous Integration
-    uses: WyriHaximus/github-workflows/.github/workflows/package.yaml@baa8113e3ade9c40145d03ba2acad366079f808f # v1.1.6
+    uses: WyriHaximus/github-workflows/.github/workflows/package.yaml@599e132241ef8731068209ca2410149f5dc071b8 # v1.2.0
