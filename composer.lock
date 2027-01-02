@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7b53ef4650fef8e4fea46c5a3d20e8a6",
+    "content-hash": "7fb80c02b4114c434ebe60834b809f5b",
     "packages": [
         {
             "name": "beberlei/assert",
@@ -1822,22 +1822,21 @@
         },
         {
             "name": "ergebnis/phpstan-rules",
-            "version": "2.20.0",
+            "version": "2.22.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/phpstan-rules.git",
-                "reference": "7b6b3a18d368be70f6f1c9a4aba9322b035767d7"
+                "reference": "e4c18363b722c5bf4e37c74ac246c03aeffd02d5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/phpstan-rules/zipball/7b6b3a18d368be70f6f1c9a4aba9322b035767d7",
-                "reference": "7b6b3a18d368be70f6f1c9a4aba9322b035767d7",
+                "url": "https://api.github.com/repos/ergebnis/phpstan-rules/zipball/e4c18363b722c5bf4e37c74ac246c03aeffd02d5",
+                "reference": "e4c18363b722c5bf4e37c74ac246c03aeffd02d5",
                 "shasum": ""
             },
             "require": {
                 "composer-runtime-api": "^2.0.0",
                 "ergebnis/version": "^1.4.0",
-                "ext-mbstring": "*",
                 "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0 || ~8.7.0",
                 "phpstan/phpstan": "^2.1.35"
             },
@@ -1848,7 +1847,7 @@
                 "ergebnis/license": "^2.11.0",
                 "ergebnis/php-cs-fixer-config": "^6.69.1",
                 "ergebnis/phpunit-slow-test-detector": "^2.29.0",
-                "ergebnis/rector-config": "~0.6.0",
+                "ergebnis/rector-config": "~0.8.0",
                 "fakerphp/faker": "^1.24.1",
                 "phpstan/extension-installer": "^1.4.4",
                 "phpstan/phpstan-deprecation-rules": "^2.0.7",
@@ -1856,6 +1855,7 @@
                 "phpstan/phpstan-strict-rules": "^2.1.3",
                 "phpunit/phpunit": "^9.6.33",
                 "psr/container": "^2.0.2",
+                "shipmonk/composer-dependency-analyser": "^1.8.4",
                 "symfony/finder": "^5.4.45",
                 "symfony/process": "^5.4.51"
             },
@@ -1867,7 +1867,7 @@
                     ]
                 },
                 "branch-alias": {
-                    "dev-main": "2.20-dev"
+                    "dev-main": "2.22-dev"
                 }
             },
             "autoload": {
@@ -1897,8 +1897,8 @@
                 "security": "https://github.com/ergebnis/phpstan-rules/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/phpstan-rules"
             },
-            "time": "2026-12-16T21:58:55+00:00",
-            "published-time": "2026-12-16T21:59:06+00:00"
+            "time": "2027-01-01T20:59:23+00:00",
+            "published-time": "2027-01-01T20:59:38+00:00"
         },
         {
             "name": "ergebnis/phpunit-slow-test-detector",
@@ -10881,48 +10881,78 @@
             "published-time": "2026-08-30T21:43:49+00:00"
         },
         {
-            "name": "symplify/phpstan-extensions",
-            "version": "12.0.2",
+            "name": "symplify/phpstan-rules",
+            "version": "14.22.1",
             "source": {
                 "type": "git",
-                "url": "https://github.com/symplify/phpstan-extensions.git",
-                "reference": "5ce15cb084eb3bc7f92b77020c59ff3d318746d5"
+                "url": "https://github.com/symplify/phpstan-rules.git",
+                "reference": "18da4bdf9c01210611f69010542b633b46270da5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symplify/phpstan-extensions/zipball/5ce15cb084eb3bc7f92b77020c59ff3d318746d5",
-                "reference": "5ce15cb084eb3bc7f92b77020c59ff3d318746d5",
+                "url": "https://api.github.com/repos/symplify/phpstan-rules/zipball/18da4bdf9c01210611f69010542b633b46270da5",
+                "reference": "18da4bdf9c01210611f69010542b633b46270da5",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.4 || ^8.0",
-                "phpstan/phpstan": "^2.0"
+                "entropy/entropy": "^0.4.25",
+                "php": ">=7.4",
+                "phpstan/phpdoc-parser": "^2.3.5",
+                "phpstan/phpstan": "^2.3"
+            },
+            "require-dev": {
+                "illuminate/container": "^11.51",
+                "nette/neon": "^3.4",
+                "nikic/php-parser": "^5.9",
+                "phpstan/extension-installer": "^1.4",
+                "phpunit/phpunit": "^13.4",
+                "rector/rector": "^2.7",
+                "rector/swiss-knife": "^2.7",
+                "shipmonk/composer-dependency-analyser": "^1.8",
+                "shipmonk/dead-code-detector": "^1.4",
+                "symfony/console": "^6.4",
+                "symfony/framework-bundle": "^6.4",
+                "symplify/easy-coding-standard": "^13.3",
+                "tomasvotruba/class-leak": "^2.3",
+                "tomasvotruba/type-coverage": "^2.5"
             },
             "type": "phpstan-extension",
             "extra": {
                 "phpstan": {
                     "includes": [
-                        "config/config.neon"
+                        "config/services/services.neon",
+                        "config/naming-rules.neon",
+                        "config/code-complexity-rules.neon",
+                        "config/configurable-rules.neon",
+                        "config/static-rules.neon",
+                        "config/modern-rules.neon",
+                        "config/symfony-rules.neon",
+                        "config/symfony-config-rules.neon",
+                        "config/doctrine-rules.neon",
+                        "config/collection-rules.neon",
+                        "config/phpunit-rules.neon",
+                        "config/ctor-rules.neon",
+                        "config/mock-rules.neon",
+                        "config/phpstan-extensions.neon"
                     ]
                 }
             },
             "autoload": {
+                "files": [
+                    "src/functions/fast-functions.php"
+                ],
                 "psr-4": {
-                    "Symplify\\PHPStanExtensions\\": "src"
+                    "Symplify\\PHPStanRules\\": "src"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
-            "description": "Pre-escaped error messages in 'symplify' error format, container aware test case and other useful extensions for PHPStan",
-            "keywords": [
-                "phpstan-extension",
-                "static analysis"
-            ],
+            "description": "Set of Symplify rules, type extensions and error formatter for PHPStan",
             "support": {
-                "issues": "https://github.com/symplify/phpstan-extensions/issues",
-                "source": "https://github.com/symplify/phpstan-extensions/tree/12.0.2"
+                "issues": "https://github.com/symplify/phpstan-rules/issues",
+                "source": "https://github.com/symplify/phpstan-rules/tree/14.22.1"
             },
             "funding": [
                 {
@@ -10934,9 +10964,8 @@
                     "type": "github"
                 }
             ],
-            "abandoned": "symplify/phpstan-rules",
-            "time": "2025-11-12T16:46:04+00:00",
-            "published-time": "2025-11-12T16:45:51+00:00"
+            "time": "2026-12-21T14:36:07+00:00",
+            "published-time": "2026-12-21T14:38:06+00:00"
         },
         {
             "name": "thecodingmachine/safe",
@@ -11373,23 +11402,23 @@
         },
         {
             "name": "wyrihaximus/phpstan-rules-wrapper",
-            "version": "14.12.0",
+            "version": "15.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/php-phpstan-rules-wrapper.git",
-                "reference": "0356d2792ff5dffba64b21614a3b926ef64e945b"
+                "reference": "a705e90951de35f7bcb7b3400980a64e249501e2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/php-phpstan-rules-wrapper/zipball/0356d2792ff5dffba64b21614a3b926ef64e945b",
-                "reference": "0356d2792ff5dffba64b21614a3b926ef64e945b",
+                "url": "https://api.github.com/repos/WyriHaximus/php-phpstan-rules-wrapper/zipball/a705e90951de35f7bcb7b3400980a64e249501e2",
+                "reference": "a705e90951de35f7bcb7b3400980a64e249501e2",
                 "shasum": ""
             },
             "require": {
-                "ergebnis/phpstan-rules": "^2.20.0",
+                "ergebnis/phpstan-rules": "^2.22.0",
                 "php": "^8.4",
                 "phpstan/extension-installer": "^1.4.4",
-                "phpstan/phpstan": "^2.4.0",
+                "phpstan/phpstan": "^2.4.1",
                 "phpstan/phpstan-deprecation-rules": "^2.0.7",
                 "phpstan/phpstan-mockery": "^2.0.1",
                 "phpstan/phpstan-phpunit": "^2.1.11",
@@ -11397,7 +11426,7 @@
                 "shipmonk/dead-code-detector": "^1.6.1",
                 "shipmonk/phpstan-rules": "^4.4.1",
                 "staabm/phpstan-psr3": "^1.0.3",
-                "symplify/phpstan-extensions": "^12.0.2",
+                "symplify/phpstan-rules": "^14.22.1",
                 "tomasvotruba/type-coverage": "^2.5.2",
                 "wyrihaximus/phpstan-no-safe": "^1.1.0",
                 "yamadashy/phpstan-friendly-formatter": "^1.5.0"
@@ -11423,7 +11452,7 @@
             "description": "🌯 PHPStan rules wrapper",
             "support": {
                 "issues": "https://github.com/WyriHaximus/php-phpstan-rules-wrapper/issues",
-                "source": "https://github.com/WyriHaximus/php-phpstan-rules-wrapper/tree/14.12.0"
+                "source": "https://github.com/WyriHaximus/php-phpstan-rules-wrapper/tree/15.0.0"
             },
             "funding": [
                 {
@@ -11431,8 +11460,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-18T22:22:16+00:00",
-            "published-time": "2026-12-18T22:23:26+00:00"
+            "time": "2027-01-02T00:37:32+00:00",
+            "published-time": "2027-01-02T00:38:22+00:00"
         },
         {
             "name": "wyrihaximus/qa-tooling-wrapper",

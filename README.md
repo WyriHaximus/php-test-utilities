@@ -49,7 +49,7 @@ The following PHPStan extensions come from [`wyrihaximus/phpstan-rules-wrapper`]
 * [`shipmonk/dead-code-detector`](https://packagist.org/packages/shipmonk/dead-code-detector)
 * [`shipmonk/phpstan-rules`](https://packagist.org/packages/shipmonk/phpstan-rules)
 * [`staabm/phpstan-psr3`](https://packagist.org/packages/staabm/phpstan-psr3)
-* [`symplify/phpstan-extensions`](https://packagist.org/packages/symplify/phpstan-extensions)
+* [`symplify/phpstan-rules`](https://packagist.org/packages/symplify/phpstan-rules)
 * [`tomasvotruba/type-coverage`](https://packagist.org/packages/tomasvotruba/type-coverage)
 * [`wyrihaximus/phpstan-no-safe`](https://packagist.org/packages/wyrihaximus/phpstan-no-safe)
 * [`yamadashy/phpstan-friendly-formatter`](https://packagist.org/packages/yamadashy/phpstan-friendly-formatter)

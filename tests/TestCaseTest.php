@@ -21,7 +21,6 @@ use function uniqid;
 
 use const DIRECTORY_SEPARATOR;
 use const PHP_INT_MAX;
-use const PHP_OS_FAMILY;
 
 final class TestCaseTest extends TestCase
 {
@@ -127,10 +126,8 @@ final class TestCaseTest extends TestCase
         mkdir($target . 'nested', 0777, true);
         file_put_contents($target . 'nested' . DIRECTORY_SEPARATOR . 'Stub.mk', "x\n");
 
-        $linkTarget = $target;
-        if (PHP_OS_FAMILY === 'Windows') {
-            $linkTarget = realpath($target);
-        }
+        $linkTarget = realpath($target);
+        self::assertIsString($linkTarget);
 
         /** @phpstan-ignore ergebnis.noErrorSuppression */
         if (! @symlink($linkTarget, $includes . 'linked-target')) {
